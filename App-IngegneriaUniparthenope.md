@@ -2,7 +2,6 @@ Welcome to the IngegneriaUniparthenope wiki!
 
 
 L'app Ingegneria Uniparthenope è pensata come strumento di supporto per gli studenti del Centro Direzionale.
-
 Di seguito sono elencate le sue funzionalità principali.
 
 
