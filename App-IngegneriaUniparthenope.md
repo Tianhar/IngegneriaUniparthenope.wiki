@@ -5,7 +5,7 @@ L'app Ingegneria Uniparthenope è pensata come strumento di supporto per gli stu
 Di seguito sono elencate le sue funzionalità principali.
 
 
- ## ** > 1. Orari delle lezioni**
+##   ** > 1. Orari delle lezioni**
 ##   **> 2. Contatti ed informazioni sui docenti e sul personale.**
 ##   **> 3. Sezione news del Dipartimento.**
 ##   **> 4. Link utili.**
