@@ -4,8 +4,8 @@
 
 
 [1. Orari delle lezioni.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Orari-delle-lezioni)  
-  [2.  Contatti ed informazioni sui docenti e sul personale.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Contatti-ed-Informazioni-su-Docenti-e-Personale)  
-  3. Sezione news del Dipartimento.  
+  [2.  Contatti ed informazioni sui docenti e sul personale.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Contatti-ed-Informazioni-su-Docenti-e-Personale)    
+[3. Sezione news del Dipartimento.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Sezione-news-del-Dipartimento.)
   4. Link utili.  
   5. Download modulistica principale.  
 
