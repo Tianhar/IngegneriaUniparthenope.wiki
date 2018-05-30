@@ -1,4 +1,3 @@
-**Orari delle lezioni:** 
 L'applicazione preleva i pdf degli orari dal sito del dipartimento e le apre sul dispositivo.
 
 Analisi dettagliata delle funzioni utilizzate:
