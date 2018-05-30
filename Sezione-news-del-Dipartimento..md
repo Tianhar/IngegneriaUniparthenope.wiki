@@ -189,36 +189,37 @@ Elenco funzioni principali utilizzate:
 `}`
 
 **NewsDownloader**: Si occupa, in un primo momento, di effettuare una richiesta http al sito del dipartimento per acquisire il codice html delle pagine nella sezione news. Dopodichè usa la libreria jsoup per effettuare un parsing dell'html in modo da poter selezionare le singole news ed inserire data, titolo e corpo in tre ArrayList di string. Si occupa anche di visualizzare in modo migliore il corpo delle news.     
+  
+
 `public class NewsDownloader extends AsyncTask<Void, Void, Void>   
 {`
     `/**`
-     `* Dichiarazione ArrayList per la data`
+     `* Dichiarazione ArrayList per la data`  
      `*/`
-    `public static ArrayList<String> newsData = new ArrayList<String>();`
+    `public static ArrayList<String> newsData = new ArrayList<String>();`  
     `/**`
-     `* Dichiarazione ArrayList per il titolo`
+     `* Dichiarazione ArrayList per il titolo`  
      `*/`
-    `public static ArrayList<String> newsTitolo = new ArrayList<String>();`
+    `public static ArrayList<String> newsTitolo = new ArrayList<String>();`  
     `/**`
-     `* Dichirazione ArrayLiist per corpo`
-     `*/`
-    `public static ArrayList<String> newsCorpo = new ArrayList<String>();`
+     `* Dichirazione ArrayLiist per corpo`       `*/`
+    `public static ArrayList<String> newsCorpo = new ArrayList<String>();`  
     `/**`
-     `* Variabile per eventuale errore download`
+     `* Variabile per eventuale errore download`  
      `*/`
-    `public static boolean erroreDownload = false;`
+    `public static boolean erroreDownload = false;`  
     `/**`
-     `* Variabile per lo stato del download`
+     `* Variabile per lo stato del download`  
      `*/`
-    `public static int downloadStatus = 0;`
-
+    `public static int downloadStatus = 0;`  
+  
     `/**`
      `* Metodo doInBackground che effettua il parsing con la pagina delle nwws e scarica i vari elementi delle news`
      `*`
      `* @param voids`
      `* @return`
      `*/`
-
+  
 
     `@Override`
     `protected Void doInBackground(Void... voids) {`
