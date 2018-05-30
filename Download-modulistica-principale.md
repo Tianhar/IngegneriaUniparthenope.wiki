@@ -1,4 +1,4 @@
-**Classe ModulisticaActivity: Classe che si occupa di inizializzare l'activity modulistica.**
+**ModulisticaActivity**: Classe che si occupa di inizializzare l'activity modulistica.
 Vengono prima creati i riferimenti a tutti i pulsanti,viene poi effettuato il parsing con tutte le pagine della modulistica.   
 
   
