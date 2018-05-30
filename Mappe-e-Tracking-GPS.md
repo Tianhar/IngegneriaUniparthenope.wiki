@@ -1,7 +1,7 @@
 Questa funzionalità permette di visualizzare e calcolare il percorso per raggiungere la sede del Centro Direzionale di Napoli.
 
 Lista delle funzioni:  
-**MapsActivity: è l’activity in cui prendiamo la posizione corrente e visualizziamo il percorso dall’origine alla destinazione.**  
+**MapsActivity**: è l’activity in cui prendiamo la posizione corrente e visualizziamo il percorso dall’origine alla destinazione.  
 `public class MapsActivity extends FragmentActivity implements OnMapReadyCallback, LocationListener {`
     `private GoogleMap mMap;`
 
@@ -238,7 +238,7 @@ Lista delle funzioni:
 
 
 
-**DrawRoute: è una classe asynctask che calcola il percorso tramite richieste json.**  
+**DrawRoute**: è una classe asynctask che calcola il percorso tramite richieste json.
 
 `public class DrawRoute extends AsyncTask<String, Void, String> {`
 
@@ -313,7 +313,7 @@ Lista delle funzioni:
 
 
 
-**FetchUrl: classe in cui costruiamo l’url per la richiesta json.**  
+**FetchUrl**: classe in cui costruiamo l’url per la richiesta json.  
 `  public class FetchUrl {`
       `/**`
       `* @param origin`  
