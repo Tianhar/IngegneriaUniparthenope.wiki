@@ -2,7 +2,7 @@ L'applicazione effettua un parsing html dal codice su _http://www.ingegneria.uni
 
 Elenco funzioni principali utilizzate:
 
-**NewsActivity: Visualizza le news o selezionandole per data attraverso uno spinner, o scorrendole con uno swipe.**
+**NewsActivity**: Visualizza le news o selezionandole per data attraverso uno spinner, o scorrendole con uno swipe.
   
 `public class NewsActivity extends AppCompatActivity {`
     `int newsIndex = 0;`
@@ -188,7 +188,7 @@ Elenco funzioni principali utilizzate:
     `}`
 `}`
 
-**NewsDownloader: Si occupa, in un primo momento, di effettuare una richiesta http al sito del dipartimento per acquisire il codice html delle pagine nella sezione news. Dopodichè usa la libreria jsoup per effettuare un parsing dell'html in modo da poter selezionare le singole news ed inserire data, titolo e corpo in tre ArrayList di string. Si occupa anche di visualizzare in modo migliore il corpo delle news.**  
+**NewsDownloader**: Si occupa, in un primo momento, di effettuare una richiesta http al sito del dipartimento per acquisire il codice html delle pagine nella sezione news. Dopodichè usa la libreria jsoup per effettuare un parsing dell'html in modo da poter selezionare le singole news ed inserire data, titolo e corpo in tre ArrayList di string. Si occupa anche di visualizzare in modo migliore il corpo delle news.     
 `public class NewsDownloader extends AsyncTask<Void, Void, Void>   
 {`
     `/**`
@@ -296,7 +296,7 @@ Elenco funzioni principali utilizzate:
 
 
 
-**OnSwipeTouchListener: Funzione di base per l'implementazione dello swipe.**
+**OnSwipeTouchListener**: Funzione di base per l'implementazione dello swipe.
 
 
 
