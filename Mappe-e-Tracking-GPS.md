@@ -200,7 +200,7 @@ Lista delle funzioni:
 
 
 
-**DrawMarker: classe disegnatrice dei markers.**  
+**DrawMarker**: classe disegnatrice dei markers.  
 `public class DrawMarker {`
 
     `public static DrawMarker INSTANCE;`
