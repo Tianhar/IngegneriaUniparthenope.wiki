@@ -7,8 +7,8 @@
   [2.  Contatti ed informazioni sui docenti e sul personale.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Contatti-ed-Informazioni-su-Docenti-e-Personale)    
 [3. Sezione news del Dipartimento.](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Sezione-news-del-Dipartimento.)  
 [4. Mappe e Tracking GPS](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Mappe-e-Tracking-GPS)    
-[5.Download Modulistica Principale](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Download-modulistica-principale)  
-[6.Utility](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Utility)
+[5. Download Modulistica Principale](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Download-modulistica-principale)  
+[6. Utility](https://github.com/Tianhar/IngegneriaUniparthenope/wiki/Utility)
 
 
 **Orari delle lezioni:**
