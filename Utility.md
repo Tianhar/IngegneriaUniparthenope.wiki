@@ -1,4 +1,4 @@
-**Funzione Utility: Classe di supporto contente metodo per Intent con facebook e verifica della connessione.**  
+** Utility**: Classe di supporto contente metodo per Intent con facebook e verifica della connessione.
 `public class Utility {`
     `/**`
      `* New facebook intent intent.`
